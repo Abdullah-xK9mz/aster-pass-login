@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f4f0"><meta name="description" content="سجّل الدخول إلى أستر باس.">
+  <title>تسجيل الدخول · أستر باس</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+<main class="page-shell">
+  <section class="auth-card" aria-label="تسجيل الدخول إلى أستر باس">
+    <aside class="visual-panel">
+      <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">✳</span><span data-brand>أستر باس</span></a>
+      <div class="visual-copy"><p class="eyebrow" data-copy="eyebrow">مساحة أكبر للعمل الجيد</p><h1><span data-copy="hero1">مساحة أوسع</span><br><span data-copy="hero2">لإنجاز أفضل.</span></h1>
+        <p class="hero-text" data-copy="heroText">مساحة عمل هادئة تجمع أفكارك وخططك وفريقك في مكان واحد.</p>
+        <div class="feature-note"><span class="check" aria-hidden="true">✓</span><div><strong data-copy="featureTitle">كل ما تحتاجه في مساحة واضحة</strong><small data-copy="featureText">ركّز على الخطوة التالية، والباقي يصبح أسهل.</small></div></div>
+      </div>
+      <div class="social-proof"><span class="avatars" aria-hidden="true"><i>JL</i><i>AM</i><i>RK</i><i>+</i></span><span data-copy="teams">انضم إلى أكثر من 12,000 فريق</span></div>
+      <span class="orb orb-a" aria-hidden="true"></span><span class="orb orb-b" aria-hidden="true"></span>
+    </aside>
+    <section class="form-panel">
+      <div class="form-wrap">
+        <div class="toolbar"><span class="secure-note"><span aria-hidden="true">◈</span><span data-copy="secure">مساحة عملك محمية</span></span>
+          <div class="toolbar-buttons"><button class="utility-button language-button" id="language-toggle" type="button" aria-label="تغيير اللغة">◎ <span id="language-label">English</span></button>
+            <button class="utility-button" id="theme-toggle" type="button" aria-label="تفعيل الوضع الداكن"><span id="theme-icon" aria-hidden="true">☾</span></button></div>
+        </div>
+        <div id="auth-view">
+          <header class="heading"><a class="mobile-brand" href="#" aria-hidden="true"><span class="brand-mark">✳</span><span data-brand>أستر باس</span></a>
+            <p class="kicker" data-copy="kicker">مساحة عملك بانتظارك</p><h2 id="form-title">أهلًا بعودتك</h2><p class="subtitle" id="form-subtitle">سجّل الدخول وتابع من حيث توقفت.</p></header>
+          <div class="mode-tabs" role="tablist" aria-label="خيارات الحساب">
+            <button class="mode-tab active" id="signin-tab" role="tab" aria-selected="true" type="button" data-copy="signIn">تسجيل الدخول</button>
+            <button class="mode-tab" id="signup-tab" role="tab" aria-selected="false" type="button" data-copy="create">إنشاء حساب</button>
+          </div>
+          <form id="auth-form" novalidate>
+            <div class="field"><label for="email" data-copy="emailLabel">البريد الإلكتروني</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">@</span><input id="email" name="email" type="email" dir="ltr" placeholder="you@example.com" autocomplete="email" required></div><p class="field-error" id="email-error"></p></div>
+            <div class="field"><label for="password" data-copy="passwordLabel">كلمة المرور</label><div class="input-wrap">
+              <input class="password-input" id="password" name="password" type="password" dir="rtl" placeholder="••••••••" autocomplete="current-password" required>
+              <button class="reveal" type="button" data-reveal="password" aria-label="إظهار كلمة المرور" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.7 12s3.1-6 9.3-6 9.3 6 9.3 6-3.1 6-9.3 6-9.3-6-9.3-6Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.7"/><path class="eye-slash" d="m4 4 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div><p class="field-error" id="password-error"></p></div>
+            <div class="field" id="confirm-field" hidden><label for="confirm-password" data-copy="confirmLabel">تأكيد كلمة المرور</label><div class="input-wrap">
+              <input class="password-input" id="confirm-password" name="confirm-password" type="password" dir="rtl" placeholder="••••••••" autocomplete="new-password">
+              <button class="reveal" type="button" data-reveal="confirm-password" aria-label="إظهار التأكيد" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.7 12s3.1-6 9.3-6 9.3 6 9.3 6-3.1 6-9.3 6-9.3-6-9.3-6Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.7"/><path class="eye-slash" d="m4 4 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div><p class="field-error" id="confirm-error"></p></div>
+            <div class="form-options" id="signin-options"><label class="remember"><input id="remember-me" type="checkbox"><span data-copy="remember">تذكّرني</span></label><button class="link-button" id="open-reset" type="button" data-copy="forgot">نسيت كلمة المرور؟</button></div>
+            <button class="primary-button" id="submit-button" type="submit"><span id="submit-label">تسجيل الدخول</span><span aria-hidden="true">←</span></button><p class="status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="divider"><span data-copy="or">أو تابع باستخدام</span></div><button class="google-button" id="google-signin" type="button"><span class="google-g" aria-hidden="true">G</span><span data-copy="google">المتابعة باستخدام Google</span></button>
+          <p class="switch-prompt"><span id="switch-question">جديد على أستر باس؟</span> <button id="switch-mode" class="link-button" type="button">أنشئ حسابًا</button></p><p class="legal" data-copy="legal">بالمتابعة، أنت توافق على شروط مساحة العمل وسياسة الخصوصية.</p>
+        </div>
+        <section class="account-view" id="account-view" aria-labelledby="account-title" hidden><div class="account-avatar" id="account-avatar">A</div><p class="kicker" data-copy="signedIn">تم تسجيل الدخول</p><h2 id="account-title" data-copy="accountTitle">أهلًا بك في مساحة عملك</h2><p class="subtitle" data-copy="accountText">تم تسجيل الدخول إلى حسابك بنجاح.</p><p class="account-label" data-copy="accountLabel">الحساب الحالي</p><p class="account-email" id="account-email"></p><button class="secondary-button" id="signout-button" type="button" data-copy="signOut">تسجيل الخروج</button><p class="status" id="account-status" role="status" aria-live="polite"></p></section>
+      </div>
+    </section>
+  </section>
+</main>
+<dialog class="reset-dialog" id="reset-dialog" aria-labelledby="reset-title"><form id="reset-form" novalidate><button class="dialog-close" id="close-reset" type="button" aria-label="إغلاق">×</button><p class="kicker" data-copy="resetKicker">استعادة الوصول</p><h2 id="reset-title" data-copy="resetTitle">إعادة تعيين كلمة المرور</h2><p class="subtitle" data-copy="resetText">أدخل بريدك الإلكتروني وسنرسل إليك رابطًا لإعادة التعيين.</p><div class="field"><label for="reset-email" data-copy="emailLabel">البريد الإلكتروني</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">@</span><input id="reset-email" type="email" dir="ltr" placeholder="you@example.com" autocomplete="email" required></div><p class="field-error" id="reset-email-error"></p></div><div class="dialog-actions"><button class="secondary-button" id="cancel-reset" type="button" data-copy="cancel">إلغاء</button><button class="primary-button" id="send-reset" type="submit" data-copy="sendReset">إرسال رابط التعيين</button></div><p class="status" id="reset-status" role="status" aria-live="polite"></p></form></dialog>
+</body>
+</html>
+
+
